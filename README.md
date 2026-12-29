@@ -1,6 +1,6 @@
 # Mohammed Abbas
 
-M.Sc. Robotics & Autonomous Systems @ KTH  
+M.Sc. student in Robotics & Autonomous Systems @ KTH  
 
 Research @ KTH Robotics, Perception and Learning Lab
 
